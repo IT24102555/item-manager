@@ -7,7 +7,7 @@ function App() {
   const [description, setDescription] = useState("");
   const [category, setCategory] = useState("");
 
-  const API = "http://localhost:5000/api/items";
+  const API = "https://item-manager-production-e411.up.railway.app";
 
   // Fetch all items
   useEffect(() => {
